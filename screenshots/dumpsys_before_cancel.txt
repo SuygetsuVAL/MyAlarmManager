@@ -1,0 +1,6 @@
+    RTC_WAKEUP #1: Alarm{8c2861a type 0 origWhen 1796815140381 whenElapsed 127327712 com.example.myalarmmanager}
+      tag=*walarm*:com.example.myalarmmanager/.AlarmReceiver
+      operation=PendingIntent{1cb354b: PendingIntentRecord{c4bb28 com.example.myalarmmanager broadcastIntent}}
+    com.example.myalarmmanager, u0: -11s91ms, 
+  u0a434:com.example.myalarmmanager +55ms running, 1 wakeups:
+      *walarm*:com.example.myalarmmanager/.AlarmReceiver

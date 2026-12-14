@@ -1,0 +1,4 @@
+    com.example.myalarmmanager, u0: -15s885ms, 
+          type=RTC_WAKEUP tag=*walarm*:com.example.myalarmmanager/.AlarmReceiver 
+  u0a434:com.example.myalarmmanager +55ms running, 1 wakeups:
+      *walarm*:com.example.myalarmmanager/.AlarmReceiver
